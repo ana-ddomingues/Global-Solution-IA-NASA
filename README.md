@@ -14,8 +14,8 @@ Grupo 13
 
 **Turma:** 2TIAO
 
-## 🎬 Vídeo Demonstrativo (Pitch)
-**[🔗 Clique aqui para assistir ao Pitch e Demonstração Técnica no YouTube](https://youtu.be/cs63kQynGPs?si=tTBza21vDVJkaZM6)**
+## 🎬 Vídeo Demonstrativo
+**[🔗 Clique aqui para assistir a demonstração do projeto no YouTube](https://youtu.be/cs63kQynGPs?si=tTBza21vDVJkaZM6)**
 
 ## 📄 Documentação Completa
 **[🔗 Clique aqui para acessar o Relatório Técnico em PDF](docs/Global_Solution.pdf)**
